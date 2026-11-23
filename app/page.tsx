@@ -19,9 +19,9 @@ const projects = [
     year: '2026',
     category: 'Web App · School Communication',
     image: '/projects/scholarflash.png',
-    copy: 'A school-to-home communication platform that gives schools one simple place to reach parents with announcements, reminders, and learner updates.',
+    copy: 'A school communication platform designed to improve information sharing between schools and parents, with targeted updates by learner, class, grade or school, alongside delivery tracking and access management.',
     link: 'https://mzansi-scholarflash.vercel.app',
-    deployed: true,
+    status: 'Live',
     tone: 'project-tone-1',
   },
   {
@@ -29,9 +29,9 @@ const projects = [
     year: '2025',
     category: 'Web App · Student Management',
     image: '/projects/co-curricular.png',
-    copy: 'A management system that helps students at UMP discover, apply for, and track co-curricular activities and events on campus.',
+    copy: 'A student management platform that simplifies access to university co-curricular activities. Students can discover opportunities, submit applications and track participation from one central system.',
     link: 'http://co-curricular-activities.vercel.app/',
-    deployed: true,
+    status: 'Live',
     tone: 'project-tone-2',
   },
   {
@@ -39,9 +39,9 @@ const projects = [
     year: '2025',
     category: 'Web App · EdTech',
     image: null,
-    copy: 'A smart study companion that helps students organize notes, set study goals, and track their learning progress effectively.',
+    copy: 'An educational technology platform designed to help students organise learning materials, manage study activities and access AI-assisted academic support.',
     link: 'https://github.com/Nokwanda09-nono/Studymate-Frontend.git',
-    deployed: false,
+    status: 'GitHub · Prototype',
     tone: 'project-tone-3',
   },
   {
@@ -49,10 +49,48 @@ const projects = [
     year: '2026',
     category: 'AI · Civic Tech',
     image: null,
-    copy: 'An AI-powered platform for tracking government accountability, service delivery reports, and citizen feedback across South Africa.',
+    copy: 'An AI-powered civic technology concept exploring how data analysis can support public-sector transparency, tender monitoring, project accountability and citizen feedback.',
     link: 'https://github.com/Mpumalanga-AI-Student-Hackathon/Group-3-GovGuard-Technologies.git',
-    deployed: false,
+    status: 'GitHub · Concept',
     tone: 'project-tone-4',
+  },
+]
+
+const skillGroups = [
+  {
+    title: 'Systems & Technical',
+    skills: [
+      'Systems Analysis & Problem Solving',
+      'Requirements Understanding',
+      'Database Management',
+      'Application Development',
+      'Software Testing & Troubleshooting',
+      'Basic Networking Fundamentals',
+    ],
+  },
+  {
+    title: 'Technologies & Tools',
+    skills: [
+      'HTML & CSS',
+      'JavaScript',
+      'React & Next.js',
+      'Python',
+      'Java & C++',
+      'SQL & NoSQL',
+      'Git & GitHub',
+      'Microsoft 365',
+      'Windows Operating Systems',
+    ],
+  },
+  {
+    title: 'Professional Competencies',
+    skills: [
+      'Analytical Thinking',
+      'Technical Documentation',
+      'Communication & Teamwork',
+      'Problem Identification',
+      'Continuous Learning',
+    ],
   },
 ]
 
@@ -85,17 +123,16 @@ export default function Page() {
           />
         ))}
       </div>
-      <div className="hero-text"><p className="eyebrow"><span className="pulse" /> Available for opportunities · 2026</p><h1>Sibongikhosi<br /><i>Gama.</i></h1><p className="hero-description">Creative developer and curious builder creating digital experiences that feel clear, useful, and alive.</p><button className="round-link" onClick={() => go('projects')} aria-label="Explore projects"><ArrowDown /></button></div><div className="hero-index"><br /><span>PORTFOLIO</span></div>
+      <div className="hero-text"><p className="eyebrow"><span className="pulse" /> Open to Graduate Opportunities · Internships · Junior ICT Roles</p><h1>Sibongikhosi<br /><i>Gama.</i></h1><p className="hero-role">ICT Graduate | Systems Analysis | Problem Solving | Application Development</p><p className="hero-description">ICT graduate passionate about understanding complex problems, analysing systems and developing practical technology solutions.</p><button className="round-link" onClick={() => go('projects')} aria-label="Explore projects"><ArrowDown /></button></div><div className="hero-index"><br /><span>PORTFOLIO</span></div>
     </section>
 
-    <section id="about" className="section about"><div className="section-label"><span>About</span><span>Solution provider · Maker · Learner</span></div><div className="about-grid"><div><p className="section-kicker">Aspiring Software Engineer</p><h2>I build with<br /><i>understanding and purpose.</i></h2></div><div className="about-copy"><p className="lead">I&apos;m an ICT graduate based in South Africa, interested in a space where technology, design, and people meet.</p><p>I enjoy making an idea from a rough sketch to a working interface. Outside of class, I experiment with frontend code, study visual systems, and connect with people building interesting things online.</p><div className="about-facts"><span>Problem solver</span><span>Team Member</span><span>Always learning</span></div></div></div></section>
+    <section id="about" className="section about"><div className="section-label"><span>About</span><span>Systems thinker · Problem solver · Learner</span></div><div className="about-grid"><div><p className="section-kicker">ICT & Systems Professional</p><h2>I solve with<br /><i>understanding and purpose.</i></h2></div><div className="about-copy"><p className="lead">I am an ICT graduate with an interest in systems analysis, application development and IT problem-solving.</p><p>I enjoy understanding how existing systems work, identifying challenges and exploring practical ways to improve processes through technology.</p><p>Through academic and independent projects, I have gained experience analysing requirements, working with databases, developing applications and translating ideas into functional solutions.</p><div className="about-facts"><span>Problem identification</span><span>Systems analysis</span><span>Application support</span><span>Always learning</span></div></div></div></section>
 
     <section id="projects" className="section projects">
-      <div className="section-label"><span>Projects Developed</span><span>2024 — Present</span></div>
+      <div className="section-label"><span>Selected Projects</span><span>Live · Prototype · Concept</span></div>
       <div className="projects-heading">
-        <h2>Growing<br /><i>Everyday.</i></h2>
-        <p>Real-world digital systems built while learning and growing as a developer.</p>
-        <p>For individual projects,I do a lot of Vibe Coding which made me speed-up the time frame, made each project to take about 2 to 3 months of development.</p>
+        <h2>Technology with<br /><i>real purpose.</i></h2>
+        <p>A collection of technology projects demonstrating my approach to problem-solving, system development, database management and the practical application of ICT concepts.</p>
       </div>
       <div className="project-marquee-wrap">
         <div className="project-marquee">
@@ -116,7 +153,7 @@ export default function Page() {
                   </div>
                 )}
                 <div className="project-card-badge">
-                  {project.deployed ? 'Live' : '🔗 GitHub'}
+                  {project.status}
                 </div>
               </div>
               <div className="project-card-info">
@@ -133,38 +170,30 @@ export default function Page() {
       </div>
     </section>
 
-    <section id="education" className="section education"><div className="section-label"><span>Education</span><span>My learning path</span></div><div className="education-grid"><h2>My Academic<br /><i>journey.</i></h2><div className="timeline"><div><span>2023 — 2025</span><h3>Diploma in ICT in Application Development</h3><p>Learning and building a foundation in software development, systems analysis, databases (SQL), and user-focused problem solving.</p></div><div><span>2026 — Present</span><h3>Advanced Diploma in ICT in Application Development</h3><p>Learning and building a NoSQL databases, software development, Cyber Security, DevOps and problem solving.</p></div><div><span>Always</span><h3>Independent Learning</h3><p>Through independent learning, I have developed skills in solving real-world problems, full-stack development, SQL databases, and system analysis. I enjoy understanding how systems should be structured based on the problems they aim to solve, designing logical solutions, and identifying ways to improve system functionality. I also enjoy helping others improve their systems by sharing ideas, analysing challenges, and proposing practical, effective solutions.</p></div></div></div></section>
+    <section id="education" className="section education"><div className="section-label"><span>Education</span><span>My learning path</span></div><div className="education-grid"><h2>My Academic<br /><i>journey.</i></h2><div className="timeline"><div><span>2023 — 2025</span><h3>Diploma in ICT in Application Development</h3><p>Developed foundational knowledge in application development, systems analysis, database management, software engineering and user-focused problem-solving.</p></div><div><span>2026 — Present</span><h3>Advanced Diploma in ICT in Application Development</h3><p>Further developing knowledge in advanced application development, NoSQL databases, cybersecurity, DevOps and software engineering practices.</p></div><div><span>Always</span><h3>Independent Learning</h3><p>Beyond formal education, I continuously explore technology through independent projects and practical problem-solving. I analyse challenges, translate ideas into logical solutions and identify opportunities to improve existing systems. I also value sharing knowledge and helping others improve their solutions.</p></div></div></div></section>
 
     <section id="skills" className="section skills-section">
       <div className="section-label"><span>Skills</span><span>Tools in my kit</span></div>
       <div className="skills-layout">
         <h2>What I<br /><i>work with.</i></h2>
-        <div className="skill-list">
-          {[
-            'HTML',
-            'JavaScript',
-            'React',
-            'Nextjs',
-            'Github & Git',
-            'Python',
-            'Java',
-            'C++',
-            'SQL',
-            'NoSQL',
-            'Problem solving',
-            'System Analysing',
-            'UI/UX Designing',
-            'Windows Troubleshooting',
-          ].map((skill) => (
-            <span key={skill}>{skill}</span>
+        <div className="skill-groups">
+          {skillGroups.map((group) => (
+            <div className="skill-group" key={group.title}>
+              <h3>{group.title}</h3>
+              <div className="skill-list">
+                {group.skills.map((skill) => (
+                  <span key={skill}>{skill}</span>
+                ))}
+              </div>
+            </div>
           ))}
         </div>
       </div>
     </section>
 
-    <section id="contact" className="contact"><div className="section-label"><span>Contact</span><span>Let's solve real world problems together. Help each other grow within the tech Industry</span></div><div className="contact-body"><h2>Let&apos;s make<br /><i>solutions.</i></h2><a className="contact-circle" href="mailto:sibonginkosigama646@gmail.com">Say hello <ArrowUpRight /></a></div><div className="contact-bottom"><a href="mailto:sibonginkosigama646@gmail.com"><Mail />Email me on Say Hello →</a><span>South Africa · Mpumalanga</span></div></section>
+    <section id="contact" className="contact"><div className="section-label"><span>Contact</span><span>Open to opportunities and collaboration</span></div><div className="contact-body"><h2>Let&apos;s work towards<br /><i>better solutions.</i></h2><a className="contact-circle" href="mailto:sibonginkosigama646@gmail.com">Say hello <ArrowUpRight /></a></div><div className="contact-bottom"><a href="mailto:sibonginkosigama646@gmail.com"><Mail />sibonginkosigama646@gmail.com</a><span>Mpumalanga, South Africa</span></div></section>
 
-    <footer className="footer"><span>© 2026 SG / ICT Graduate</span><div><a href="https://github.com/Gama646" target="_blank" rel="noreferrer"><Code2 /> GitHub</a><a href="https://www.linkedin.com/in/gama646" target="_blank" rel="noreferrer"><Code2 /> LinkedIn</a><a href="https://www.instagram.com/catha2088" target="_blank" rel="noreferrer"><Code2 /> Instagram</a></div><button onClick={() => go('home')}>Back to top ↑</button></footer>
+    <footer className="footer"><span>© 2026 SG / ICT Graduate</span><div><a href="https://github.com/Gama646" target="_blank" rel="noreferrer"><Code2 /> GitHub</a><a href="https://www.linkedin.com/in/gama646" target="_blank" rel="noreferrer"><Code2 /> LinkedIn</a></div><button onClick={() => go('home')}>Back to top ↑</button></footer>
     <SpeedInsights />
   </main>
 }
