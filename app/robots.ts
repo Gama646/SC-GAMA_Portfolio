@@ -1,3 +1,3 @@
 export default function robots() {
-    return { rules: { userAgent: "*", allow: "/" }, sitemap: "https://sc-gama-portfolio.vercel.app/sitemap.xml" };
+    return { rules: { userAgent: "*", allow: "/" }, sitemap: "https://sibongikhosi-gama.vercel.app/sitemap.xml" };
 }

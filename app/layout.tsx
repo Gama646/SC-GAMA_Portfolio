@@ -3,7 +3,7 @@ import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
-const siteUrl = 'https://sc-gama-portfolio.vercel.app'
+const siteUrl = 'https://sibongikhosi-gama.vercel.app'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
